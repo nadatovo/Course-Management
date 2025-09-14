@@ -1,0 +1,7 @@
+ID: 3
+name: pl2
+Instructor: samar
+Room: R2
+price : 200
+braunch : ccc
+parent course: pl1
